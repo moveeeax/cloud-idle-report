@@ -31,3 +31,7 @@ cloud-idle-report --provider aws --provider hcloud --min-idle-days 30 \
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [aws-orphan-finder](https://github.com/moveeeax/aws-orphan-finder/issues/4).
